@@ -1,0 +1,183 @@
+TY  - JOUR
+AU  - Prasad, Arvind
+AU  - Chandra, Shalini
+TI  - PhiUSIIL: A diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning
+JO  - Computers & Security
+VL  - 136
+SP  - 103545
+PY  - 2024
+DO  - 10.1016/j.cose.2023.103545
+ER  -
+
+TY  - JOUR
+AU  - Rawla, Anish
+AU  - Singh, Shreya
+AU  - Daniyal, Md
+AU  - Dubey, Preeti
+TI  - Detection of Phishing Attacks in PhiUSIIL Dataset using Deep Learning
+JO  - Procedia Computer Science
+VL  - 259
+SP  - 543
+EP  - 552
+PY  - 2025
+DO  - 10.1016/j.procs.2025.04.003
+ER  -
+
+TY  - JOUR
+AU  - Misiek, Milosz
+AU  - Hyla, Tomasz
+TI  - XGBoost-Based URL Phishing Detection Method With Cross-Dataset Validation
+JO  - IEEE Access
+VL  - 14
+SP  - 43200
+EP  - 43212
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3672690
+ER  -
+
+TY  - JOUR
+AU  - Petchetti, Sai Charan
+TI  - Beyond 99.9% accuracy: feature engineering and dataset artefacts in phishing URL detection
+JO  - Royal Society Open Science
+VL  - 13
+IS  - 12
+PY  - 2026
+DO  - 10.1098/rsos.260829
+ER  -
+
+TY  - JOUR
+AU  - Rahman, Alrafiful
+AU  - Rachmadi, Pratiwi
+AU  - Kaylila, Farah
+AU  - Khatami, Sae
+AU  - Stefani, Maria
+TI  - Phishing URL Detection Using Hybrid CNN-BiLSTM Character-Level Deep Learning
+JO  - Progresif: Jurnal Ilmiah Komputer
+VL  - 22
+IS  - 3
+SP  - 617
+EP  - 626
+PY  - 2026
+DO  - 10.35889/progresif.v22i3.3753
+ER  -
+
+TY  - CONF
+AU  - Ferdaws, Rawshon
+AU  - Majd, Nahid Ebrahimi
+TI  - Phishing URL Detection Using Machine Learning and Deep Learning
+T2  - 2024 IEEE World AI IoT Congress (AIIoT)
+SP  - 485
+EP  - 490
+PY  - 2024
+DO  - 10.1109/AIIoT61789.2024.10579005
+ER  -
+
+TY  - CONF
+AU  - Briceño, Jean
+AU  - Alarcon, Bill
+AU  - Mansilla-Lopez, Juan
+AU  - Loza, Ricardo
+TI  - A Lightweight Character-Level CNN with Dual Pooling for URL-Based Phishing Detection
+T2  - 2026 IEEE XXXIII International Conference on Electronics, Electrical Engineering and Computing (INTERCON)
+SP  - 1
+EP  - 8
+PY  - 2026
+DO  - 10.1109/INTERCON71992.2026.11768164
+ER  -
+
+TY  - CONF
+AU  - Malhotra, Anshu
+AU  - Pandey, Abhishek Kumar
+AU  - Singh, Dushyant Kumar
+AU  - Rubbina
+TI  - Ensemble Machine Learning for Phishing URL Detection: A Comparative and Explainable Study on the PhiUSIIL Dataset
+T2  - 2026 3rd International Conference on Multidisciplinary Research and Innovations in Engineering (MRIE)
+SP  - 922
+EP  - 927
+PY  - 2026
+DO  - 10.1109/MRIE72192.2026.11795111
+ER  -
+
+TY  - JOUR
+AU  - Hochreiter, Sepp
+AU  - Schmidhuber, Jürgen
+TI  - Long Short-Term Memory
+JO  - Neural Computation
+VL  - 9
+IS  - 8
+SP  - 1735
+EP  - 1780
+PY  - 1997
+DO  - 10.1162/neco.1997.9.8.1735
+ER  -
+
+TY  - JOUR
+AU  - Schuster, M.
+AU  - Paliwal, K. K.
+TI  - Bidirectional recurrent neural networks
+JO  - IEEE Transactions on Signal Processing
+VL  - 45
+IS  - 11
+SP  - 2673
+EP  - 2681
+PY  - 1997
+DO  - 10.1109/78.650093
+ER  -
+
+TY  - CONF
+AU  - Kim, Yoon
+TI  - Convolutional Neural Networks for Sentence Classification
+T2  - Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)
+SP  - 1746
+EP  - 1751
+PY  - 2014
+DO  - 10.3115/v1/D14-1181
+ER  -
+
+TY  - GEN
+AU  - Zhang, Xiang
+AU  - Zhao, Junbo
+AU  - LeCun, Yann
+TI  - Character-level Convolutional Networks for Text Classification
+T2  - arXiv preprint arXiv:1509.01626
+PY  - 2015
+DO  - 10.48550/arXiv.1509.01626
+ER  -
+
+TY  - GEN
+AU  - Le, Hung
+AU  - Pham, Quang
+AU  - Sahoo, Doyen
+AU  - Hoi, Steven C. H.
+TI  - URLNet: Learning a URL Representation with Deep Learning for Malicious URL Detection
+T2  - arXiv preprint arXiv:1802.03162
+PY  - 2018
+DO  - 10.48550/arXiv.1802.03162
+ER  -
+
+TY  - JOUR
+AU  - Geirhos, Robert
+AU  - Jacobsen, Jörn-Henrik
+AU  - Michaelis, Claudio
+AU  - Zemel, Richard
+AU  - Brendel, Wieland
+AU  - Bethge, Matthias
+AU  - Wichmann, Felix A.
+TI  - Shortcut learning in deep neural networks
+JO  - Nature Machine Intelligence
+VL  - 2
+IS  - 11
+SP  - 665
+EP  - 673
+PY  - 2020
+DO  - 10.1038/s42256-020-00257-z
+ER  -
+
+TY  - GEN
+AU  - Kingma, Diederik P.
+AU  - Ba, Jimmy
+TI  - Adam: A Method for Stochastic Optimization
+T2  - arXiv preprint arXiv:1412.6980
+PY  - 2014
+DO  - 10.48550/arXiv.1412.6980
+ER  -
