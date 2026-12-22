@@ -1,0 +1,243 @@
+{
+  "n_test": 35236,
+  "n_errors": 3336,
+  "false_negatives": 2994,
+  "false_positives": 342,
+  "traits": {
+    "all_phishing": {
+      "n": 14894,
+      "median_length": 26.0,
+      "share_has_path": 0.5946689942258627,
+      "share_https": 0.4822076003759903,
+      "share_had_www": 0.41701356250839267,
+      "mean_digit_share": 0.08240608632590544,
+      "mean_hyphens": 0.6683228145561971,
+      "top_tld": {
+        "com": 0.429,
+        "app": 0.06,
+        "co": 0.053,
+        "net": 0.032,
+        "ru": 0.029
+      }
+    },
+    "all_legit": {
+      "n": 20342,
+      "median_length": 15.0,
+      "share_has_path": 0.0,
+      "share_https": 1.0,
+      "share_had_www": 1.0,
+      "mean_digit_share": 0.0038630819565252986,
+      "mean_hyphens": 0.08268606823321208,
+      "top_tld": {
+        "com": 0.514,
+        "org": 0.122,
+        "uk": 0.045,
+        "net": 0.029,
+        "de": 0.024
+      }
+    },
+    "false_negatives": {
+      "n": 2994,
+      "median_length": 14.0,
+      "share_has_path": 0.0,
+      "share_https": 0.030394121576486306,
+      "share_had_www": 0.9575818303273214,
+      "mean_digit_share": 0.008528810709394112,
+      "mean_hyphens": 0.11523046092184369,
+      "top_tld": {
+        "com": 0.619,
+        "net": 0.055,
+        "org": 0.048,
+        "info": 0.022,
+        "ru": 0.021
+      }
+    },
+    "false_positives": {
+      "n": 342,
+      "median_length": 15.0,
+      "share_has_path": 0.0,
+      "share_https": 1.0,
+      "share_had_www": 1.0,
+      "mean_digit_share": 0.046984774293855815,
+      "mean_hyphens": 0.2982456140350877,
+      "top_tld": {
+        "com": 0.608,
+        "net": 0.05,
+        "ru": 0.032,
+        "org": 0.023,
+        "info": 0.023
+      }
+    }
+  },
+  "phishing_bare_host": {
+    "n": 6037,
+    "missed": 2994,
+    "recall": 0.5041
+  },
+  "phishing_with_path": {
+    "n": 8857,
+    "missed": 0
+  },
+  "probability_of_false_negatives": {
+    "count": 2994.0,
+    "mean": 0.195,
+    "std": 0.108,
+    "min": 0.008,
+    "25%": 0.116,
+    "50%": 0.171,
+    "75%": 0.257,
+    "max": 0.499
+  },
+  "fn_most_confident": [
+    {
+      "url_norm": "amurt.org.uk",
+      "prob_phishing": 0.0075484985
+    },
+    {
+      "url_norm": "thewhistleblowers.org",
+      "prob_phishing": 0.012346265
+    },
+    {
+      "url_norm": "kavach.mail.gov.in",
+      "prob_phishing": 0.012546557
+    },
+    {
+      "url_norm": "btw.co.il",
+      "prob_phishing": 0.014974597
+    },
+    {
+      "url_norm": "characterthelight.jp",
+      "prob_phishing": 0.015555182
+    },
+    {
+      "url_norm": "reason.org.nz",
+      "prob_phishing": 0.017849123
+    },
+    {
+      "url_norm": "thirdrange.co.uk",
+      "prob_phishing": 0.018475117
+    },
+    {
+      "url_norm": "gumm.org",
+      "prob_phishing": 0.019155346
+    }
+  ],
+  "fp_most_confident": [
+    {
+      "url_norm": "doulmousi.asfalisinet.my-pro-office.gr",
+      "prob_phishing": 0.99991655
+    },
+    {
+      "url_norm": "5858-7979.xyz",
+      "prob_phishing": 0.9994871
+    },
+    {
+      "url_norm": "en.eghtesadonline.com",
+      "prob_phishing": 0.9934429
+    },
+    {
+      "url_norm": "app.montexaquez.com",
+      "prob_phishing": 0.99185985
+    },
+    {
+      "url_norm": "3.dk",
+      "prob_phishing": 0.9909203
+    },
+    {
+      "url_norm": "our-lady-of-sorrows-santa-barbara.com",
+      "prob_phishing": 0.99056417
+    },
+    {
+      "url_norm": "13.cl",
+      "prob_phishing": 0.9884631
+    },
+    {
+      "url_norm": "rmc.latinadanza.com",
+      "prob_phishing": 0.98666483
+    }
+  ],
+  "fn_random_sample": [
+    {
+      "url_norm": "bayception.pw",
+      "prob_phishing": 0.26682803
+    },
+    {
+      "url_norm": "ios.run",
+      "prob_phishing": 0.48077264
+    },
+    {
+      "url_norm": "fazacell.com",
+      "prob_phishing": 0.14654572
+    },
+    {
+      "url_norm": "frjcohsa.com",
+      "prob_phishing": 0.20501544
+    },
+    {
+      "url_norm": "elitesleepnw.com",
+      "prob_phishing": 0.1257086
+    },
+    {
+      "url_norm": "pandemidesteksistemi.org",
+      "prob_phishing": 0.25027728
+    },
+    {
+      "url_norm": "polishpod101.com",
+      "prob_phishing": 0.165413
+    },
+    {
+      "url_norm": "jejach.net",
+      "prob_phishing": 0.11005198
+    },
+    {
+      "url_norm": "fulljob.store",
+      "prob_phishing": 0.48802146
+    },
+    {
+      "url_norm": "paprikaproduksiyon.com",
+      "prob_phishing": 0.08468497
+    },
+    {
+      "url_norm": "searchforca.com",
+      "prob_phishing": 0.13740663
+    },
+    {
+      "url_norm": "fpug.com",
+      "prob_phishing": 0.15680553
+    }
+  ],
+  "fp_random_sample": [
+    {
+      "url_norm": "rvthereyet.cc",
+      "prob_phishing": 0.6185304
+    },
+    {
+      "url_norm": "medovyye-shtuchki.ru",
+      "prob_phishing": 0.5429112
+    },
+    {
+      "url_norm": "timeschedule.online",
+      "prob_phishing": 0.7125063
+    },
+    {
+      "url_norm": "e-ink-info.com",
+      "prob_phishing": 0.5400027
+    },
+    {
+      "url_norm": "frac.tl",
+      "prob_phishing": 0.500663
+    },
+    {
+      "url_norm": "officialsham69.com",
+      "prob_phishing": 0.5314286
+    },
+    {
+      "url_norm": "doulmousi.asfalisinet.my-pro-office.gr",
+      "prob_phishing": 0.99991655
+    },
+    {
+      "url_norm": "khl.ru",
+      "prob_phishing": 0.5676398
+    }
+  ]
+}

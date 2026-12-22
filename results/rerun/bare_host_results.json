@@ -1,0 +1,130 @@
+{
+  "seed": 42,
+  "subset": "test, bare host only",
+  "n": 26379,
+  "n_phishing": 6037,
+  "n_legit": 20342,
+  "models": {
+    "baseline_tfidf_lr": {
+      "macro_f1": 0.7930765430961604,
+      "precision_macro": 0.8841323638369478,
+      "recall_macro": 0.753140015361307,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19966,
+          376
+        ],
+        [
+          2869,
+          3168
+        ]
+      ],
+      "macro_f1_ci95": [
+        0.7869,
+        0.7993
+      ],
+      "phishing_recall": 0.5248,
+      "phishing_precision": 0.8939
+    },
+    "cnn_bilstm": {
+      "macro_f1": 0.7844775837382625,
+      "precision_macro": 0.8843790731356417,
+      "recall_macro": 0.7436229004806284,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          20000,
+          342
+        ],
+        [
+          2994,
+          3043
+        ]
+      ],
+      "macro_f1_ci95": [
+        0.7776,
+        0.7919
+      ],
+      "diff_to_baseline_ci95": [
+        -0.013,
+        -0.0042
+      ],
+      "phishing_recall": 0.5041,
+      "phishing_precision": 0.899
+    },
+    "cnn_cnn": {
+      "macro_f1": 0.7857580228413912,
+      "precision_macro": 0.879251491481641,
+      "recall_macro": 0.7460381102494699,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19950,
+          392
+        ],
+        [
+          2950,
+          3087
+        ]
+      ],
+      "macro_f1_ci95": [
+        0.7791,
+        0.7922
+      ],
+      "diff_to_baseline_ci95": [
+        -0.0114,
+        -0.003
+      ],
+      "phishing_recall": 0.5113,
+      "phishing_precision": 0.8873
+    },
+    "cnn_lstm": {
+      "macro_f1": 0.7848580267263552,
+      "precision_macro": 0.8473271251038281,
+      "recall_macro": 0.7527611412837822,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19617,
+          725
+        ],
+        [
+          2770,
+          3267
+        ]
+      ],
+      "macro_f1_ci95": [
+        0.7785,
+        0.7915
+      ],
+      "diff_to_baseline_ci95": [
+        -0.0128,
+        -0.004
+      ],
+      "phishing_recall": 0.5412,
+      "phishing_precision": 0.8184
+    },
+    "bilstm_only": {
+      "macro_f1": 0.7650836253632147,
+      "precision_macro": 0.8966106566277806,
+      "recall_macro": 0.7216930923481125,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          20149,
+          193
+        ],
+        [
+          3303,
+          2734
+        ]
+      ],
+      "macro_f1_ci95": [
+        0.7583,
+        0.7723
+      ],
+      "diff_to_baseline_ci95": [
+        -0.0328,
+        -0.0233
+      ],
+      "phishing_recall": 0.4529,
+      "phishing_precision": 0.9341
+    }
+  }
+}

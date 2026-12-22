@@ -62,7 +62,7 @@ python scripts/eval_bare_host.py
 python scripts/make_architecture_figure.py
 ```
 
-Neural results can differ slightly between machines because oneDNN floating-point order is not fixed.
+Neural results differ between runs, even on the same machine, because oneDNN floating-point order is not fixed. A second run from a clean clone reproduced the baseline exactly and moved neural test macro-F1 by up to 0.004; on bare-host URLs it put the baseline ahead of every neural model. Both runs are compared in [docs/analysis.md](docs/analysis.md), and the raw files are in `results/rerun/`.
 
 ## Repository layout
 

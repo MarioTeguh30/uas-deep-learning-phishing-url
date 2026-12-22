@@ -88,3 +88,19 @@ and the cheapest neural model is CNN-CNN.
 - The bare-host subset was chosen after inspecting test errors.
 - Two models reached the 10-epoch cap, so their results are for a fixed budget and may not be converged.
 - The dense layer and embedding were not ablated.
+
+## Second run with the same seed
+
+A clean clone of the repository was run again on the same machine with seed 42 (`results/rerun/`). The baseline reproduced exactly; the neural models did not, most likely because floating-point order on the CPU is not fixed. The numbers above are from the first run, which also produced the released weights.
+
+| Model | Test macro-F1 (run 1 / 2) | Bare-host macro-F1 (run 1 / 2) | Run 2, difference to baseline (95% CI) |
+|---|---|---|---|
+| Baseline | 0.9027 / 0.9027 | 0.793 / 0.793 | n/a |
+| CNN-BiLSTM | 0.8997 / 0.9000 | 0.789 / 0.784 | -0.013 to -0.004 |
+| CNN-CNN | 0.8988 / 0.9000 | 0.791 / 0.786 | -0.011 to -0.003 |
+| CNN-LSTM | 0.8918 / 0.8961 | 0.777 / 0.785 | -0.013 to -0.004 |
+| BiLSTM only | 0.8942 / 0.8946 | 0.772 / 0.765 | -0.033 to -0.023 |
+
+Holds in both runs: the baseline is not beaten; a second Conv1D in place of the BiLSTM changes macro-F1 by less than 0.002; removing Conv1D costs at least 0.005.
+
+Does not hold in both runs: that CNN-BiLSTM and CNN-CNN cannot be told apart from the baseline on bare hosts (in run 2 the baseline is ahead); the size of the cost of a one-directional LSTM; the early overfitting of CNN-LSTM (it ran 10 epochs in run 2).
