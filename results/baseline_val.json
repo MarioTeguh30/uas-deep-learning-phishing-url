@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "split": "validation",
+  "results": [
+    {
+      "view": "url_raw",
+      "macro_f1": 0.9963088246891949,
+      "precision_macro": 0.9968608985677849,
+      "recall_macro": 0.9957844816229746,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          20260,
+          0
+        ],
+        [
+          128,
+          15054
+        ]
+      ],
+      "parameters": 200001,
+      "seconds": 23.3
+    },
+    {
+      "view": "url_norm",
+      "macro_f1": 0.9016275174866526,
+      "precision_macro": 0.9197233160135568,
+      "recall_macro": 0.893830337349407,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19848,
+          412
+        ],
+        [
+          2915,
+          12267
+        ]
+      ],
+      "parameters": 200001,
+      "seconds": 21.2
+    }
+  ]
+}
