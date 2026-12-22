@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Phishing URL Detection with CNN-BiLSTM versus Character N-gram Logistic Regression on Bare-Host URLs: Article Draft, Code and Models"
+type: software
+authors:
+  - family-names: "Nurhilmanny"
+    given-names: "Rizky Teguh"
+    affiliation: "Universitas Islam Negeri Sultan Maulana Hasanuddin Banten"
+version: "v1.0-uas"
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.25520645"
+license: MIT
+repository-code: "https://github.com/MarioTeguh30/uas-deep-learning-phishing-url"
+keywords:
+  - phishing detection
+  - URL classification
+  - CNN-BiLSTM
+  - shortcut learning

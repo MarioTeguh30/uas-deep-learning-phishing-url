@@ -1,11 +1,13 @@
 # CNN-BiLSTM versus Character N-gram Logistic Regression for Phishing URL Detection on Bare-Host URLs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25520645.svg)](https://doi.org/10.5281/zenodo.25520645)
+
 Indonesian title: Perbandingan CNN-BiLSTM dan Regresi Logistik N-gram Karakter untuk Deteksi URL Phishing Host Polos.
 
 Individual research project for the Deep Learning final exam (UAS), UIN Sultan Maulana Hasanuddin Banten, 7th semester, lecturer Ahmad Tabrani.
 Author: Rizky Teguh Nurhilmanny.
 
-Status: experiments and analysis finished; article, Zenodo record and release `v1.0-uas` pending.
+Status: experiments, analysis, article draft and release `v1.0-uas` finished. Archive with article, code snapshot, model weights and dataset copy: https://doi.org/10.5281/zenodo.25520645.
 
 ## Research question
 
@@ -84,6 +86,10 @@ Limitations: one seed; an easy-by-form dataset; a post-hoc subset; two models st
 1. Build a phishing set where legitimate URLs also have paths and queries, then repeat the comparison without a format shortcut.
 2. Add host-level features such as certificate age or page content, because bare-host URL strings alone reached only 0.53 recall on phishing.
 3. Test whether pretrained character or subword encoders beat the baseline on bare-host URLs, with several seeds and confidence intervals.
+
+## How to cite
+
+See `CITATION.cff`. Archive DOI: 10.5281/zenodo.25520645. The article is a course assignment draft and has not been peer reviewed.
 
 ## License
 
