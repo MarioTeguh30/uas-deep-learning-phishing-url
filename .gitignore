@@ -7,3 +7,4 @@ __pycache__/
 *.keras
 !models/best_model.keras
 docs/template/
+zenodo_package/
