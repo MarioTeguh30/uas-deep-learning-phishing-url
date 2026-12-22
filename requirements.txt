@@ -1,0 +1,6 @@
+# Versions used on the author's machine (Python 3.12.3, Windows 11)
+pandas==3.0.6
+numpy==2.5.1
+scikit-learn==1.9.1
+tensorflow==2.21.0
+matplotlib==3.11.1
