@@ -30,10 +30,11 @@ Evidence is limited to the two layers that were removed or replaced. The embeddi
 On bare-host URLs the intervals for the difference to the baseline are: Conv1D removed -0.027 to -0.017, LSTM -0.020 to -0.011,
 second Conv1D -0.007 to +0.002 and proposed model -0.009 to +0.0001. The first two lie entirely below zero.
 
-The convolutional layer is the one whose removal costs the most, so it is the most important of the layers tested.
-A caveat applies: the BiLSTM-only model had not converged after 10 epochs (validation loss still falling), so part of the
-gap may come from slower convergence and not from a limit of the architecture.
-The recurrent layer adds little once a convolutional layer is present: replacing it with a second Conv1D changes the score by less than 0.002.
+Removing the convolution costs 0.0055 on the full test split and 0.0171 on bare-host URLs; making the LSTM one-directional costs 0.0079 and 0.0114.
+The order of these two changes differs between the two views, so the data do not rank them against each other.
+Both cost more than replacing the BiLSTM with a second Conv1D (less than 0.002 on either view), so the recurrent layer is the one the model needs least,
+and the convolution contributes more than the recurrent layer.
+A caveat applies: the BiLSTM-only model had not converged after 10 epochs (validation loss still falling), so part of its gap may come from slower convergence and not from a limit of the architecture.
 
 ## Overfitting and underfitting (figures/loss_curves.png)
 
@@ -50,8 +51,8 @@ Early stopping used patience 2 on validation loss with the best weights restored
 
 3,363 of 35,236 predictions are wrong: 2,833 phishing URLs scored as legitimate (false negatives) and 530 legitimate URLs scored as phishing (false positives).
 
-Pattern 1, the dominant one: every false negative is a bare host. The model flags all 8,857 phishing URLs with a path,
-so the path is a shortcut that survives removing the scheme and `www.`. Recall on the 6,037 bare-host phishing URLs is 0.531.
+Pattern 1, the dominant one: every false negative is a bare host. The model flags all 8,857 phishing URLs that have a slash after the host
+(a trailing slash alone for 4,705 of them, a path or query for 4,152), so the slash is a shortcut that survives removing the scheme and `www.`. Recall on the 6,037 bare-host phishing URLs is 0.531.
 Of the false negatives, 95.7% originally started with `www.`, against 41.7% of all phishing URLs, so these are phishing URLs written in the same form as every legitimate URL in the dataset.
 
 Pattern 2: false positives (all legitimate by construction) contain more digits (3.8% of characters against 0.4% for legitimate test URLs overall) and use `.info`, `.net` and other less common top-level domains more often (`.com` is 39.6% of false positives against 51.4% of legitimate URLs). Subdomain depth does not separate them: false positives average 1.21 dots in the host against 1.16 for all legitimate URLs.

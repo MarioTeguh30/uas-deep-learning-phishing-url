@@ -11,7 +11,7 @@ Status: experiments and analysis finished; article, Zenodo record and release `v
 
 Once the cues that make the dataset easy (the `https://` scheme and the leading `www.`) are removed, does a CNN-BiLSTM still detect phishing URLs better than a character n-gram logistic regression baseline?
 
-Answer in this study: no evidence that it does. See [docs/analysis.md](docs/analysis.md).
+Answer in this study: no evidence that it does. See [docs/analysis.md](docs/analysis.md). The article draft is in `article/`.
 
 ## Dataset
 
@@ -19,7 +19,7 @@ PhiUSIIL Phishing URL Dataset, UCI Machine Learning Repository #967, licensed CC
 Prasad and Chandra, Computers & Security, 2024, DOI 10.1016/j.cose.2023.103545.
 235,795 rows (134,850 legitimate, 100,945 phishing); 235,370 after removing 425 duplicate URLs.
 
-Known property that shapes the study: every legitimate URL starts with `www.` and has no path or query, while 41.5% of phishing URLs start with `www.` and 28.2% have a path or query. Removing the scheme and `www.` lowers a character n-gram logistic regression from 0.9954 to 0.9007 accuracy on a 60,000 row sample, but the path remains a perfect cue for phishing, which is why a bare-host evaluation is added.
+Known property that shapes the study: every legitimate URL starts with `www.` and has no path or query, while 41.5% of phishing URLs start with `www.`, 59.7% have a slash after the host (31.3% only a trailing slash, 28.4% a path or query) and no legitimate URL has one. Removing the scheme and `www.` lowers a character n-gram logistic regression from 0.9954 to 0.9007 accuracy on a 60,000 row sample, but a slash after the host remains a perfect cue for phishing, which is why a bare-host evaluation is added.
 
 Labels in this project: 1 = phishing, 0 = legitimate (the original file uses the opposite).
 
