@@ -6,3 +6,4 @@ __pycache__/
 .ipynb_checkpoints/
 *.keras
 !models/best_model.keras
+docs/template/
