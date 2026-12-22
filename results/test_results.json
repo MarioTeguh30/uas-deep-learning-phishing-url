@@ -1,0 +1,96 @@
+{
+  "seed": 42,
+  "split": "test",
+  "models": {
+    "baseline_tfidf_lr": {
+      "view": "url_norm",
+      "macro_f1": 0.9026981058384496,
+      "precision_macro": 0.9218364512144515,
+      "recall_macro": 0.894141950542857,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19966,
+          376
+        ],
+        [
+          2878,
+          12016
+        ]
+      ],
+      "parameters": 200001,
+      "seconds": 21.5
+    },
+    "cnn_bilstm": {
+      "macro_f1": 0.8997046981120009,
+      "precision_macro": 0.9164007807221717,
+      "recall_macro": 0.8918673541312894,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19812,
+          530
+        ],
+        [
+          2833,
+          12061
+        ]
+      ],
+      "parameters": 88769,
+      "train_seconds": 517.7,
+      "epochs_run": 10
+    },
+    "cnn_cnn": {
+      "macro_f1": 0.8988247809405145,
+      "precision_macro": 0.9124283725909013,
+      "recall_macro": 0.8919318943765385,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19648,
+          694
+        ],
+        [
+          2711,
+          12183
+        ]
+      ],
+      "parameters": 39169,
+      "train_seconds": 95.8,
+      "epochs_run": 8
+    },
+    "cnn_lstm": {
+      "macro_f1": 0.891776237298672,
+      "precision_macro": 0.9043518573939954,
+      "recall_macro": 0.8852979103654881,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19486,
+          856
+        ],
+        [
+          2790,
+          12104
+        ]
+      ],
+      "parameters": 51649,
+      "train_seconds": 199.1,
+      "epochs_run": 5
+    },
+    "bilstm_only": {
+      "macro_f1": 0.8942341575928696,
+      "precision_macro": 0.9150757275417047,
+      "recall_macro": 0.8853955524885938,
+      "confusion_matrix [[TN, FP], [FN, TP]]": [
+        [
+          19912,
+          430
+        ],
+        [
+          3099,
+          11795
+        ]
+      ],
+      "parameters": 62081,
+      "train_seconds": 864.3,
+      "epochs_run": 10
+    }
+  }
+}
